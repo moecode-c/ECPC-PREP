@@ -25,7 +25,7 @@ void bfs(int node)
         if(u == m){
             return;
         }
-        if(u*2 <= 2*m && dist[u*2] == -1){
+        if(u*2 < (int)dist.size() && dist[u*2] == -1){
             dist[u*2] = dist[u] + 1;
             q.push(u*2);
         }
@@ -40,7 +40,7 @@ int32_t main()
 {
     fast_io();
     cin >> n >> m;
-    dist.assign(2*m+1, -1);
+    dist.assign(2*max(n, m)+1, -1);
     bfs(n);
     cout << dist[m] << endl;
     return 0;
