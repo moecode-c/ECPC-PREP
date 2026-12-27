@@ -1,6 +1,3 @@
-coach graph problem O 
-problem 85 
-problem 10
-problem adhocs two pointer D problem j
-problem F binary search
 1538c
+702b
+2051D
